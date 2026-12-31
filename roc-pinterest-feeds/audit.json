@@ -1,0 +1,137 @@
+{
+  "source_items": 102,
+  "skipped_missing_fields": [],
+  "skipped_foreign_link": [],
+  "excluded_flag_duplicates": [
+    "The Free to Play Tee \u2014 Classic Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Classic Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Classic Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Classic Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Classic Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Classic Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Classic Fit (Juneteenth Flag Colors)",
+    "The Free to Play Hoodie (Juneteenth Flag Colors)",
+    "The Free to Play Hoodie (Juneteenth Flag Colors)",
+    "The Free to Play Hoodie (Juneteenth Flag Colors)",
+    "The Free to Play Hoodie (Juneteenth Flag Colors)",
+    "The Free to Play Hoodie (Juneteenth Flag Colors)",
+    "The Free to Play Hoodie (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Loose Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Loose Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Loose Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Loose Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Loose Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Loose Fit (Juneteenth Flag Colors)",
+    "The Free to Play Tee \u2014 Loose Fit (Juneteenth Flag Colors)"
+  ],
+  "distinct_products": 22,
+  "boards": {
+    "Pickleball Outfits & Style": {
+      "file": "pickleball-outfits-style.xml",
+      "matched": 13,
+      "published_items": 8,
+      "items": [
+        "https://rallyoffcourt.com/products/the-free-to-play-hoodie",
+        "https://rallyoffcourt.com/products/the-roc-partial-availability-crop-white",
+        "https://rallyoffcourt.com/products/the-roc-partial-availability-crop-black",
+        "https://rallyoffcourt.com/products/the-roc-incognito-hat-white",
+        "https://rallyoffcourt.com/products/the-roc-incognito-hat-black",
+        "https://rallyoffcourt.com/products/the-roc-bare-minimum-tank-white",
+        "https://rallyoffcourt.com/products/the-roc-bare-minimum-tank-black",
+        "https://rallyoffcourt.com/products/the-roc-uniform-tee-white"
+      ]
+    },
+    "Women's Pickleball Apparel": {
+      "file": "womens-pickleball-apparel.xml",
+      "matched": 5,
+      "published_items": 5,
+      "items": [
+        "https://rallyoffcourt.com/products/the-roc-partial-availability-crop-white",
+        "https://rallyoffcourt.com/products/the-roc-partial-availability-crop-black",
+        "https://rallyoffcourt.com/products/the-roc-bare-minimum-tank-white",
+        "https://rallyoffcourt.com/products/the-roc-bare-minimum-tank-black",
+        "https://rallyoffcourt.com/products/the-free-to-play-tee-loose-fit"
+      ]
+    },
+    "Life Beyond Play": {
+      "file": "life-beyond-play.xml",
+      "matched": 6,
+      "published_items": 6,
+      "items": [
+        "https://rallyoffcourt.com/products/the-free-to-play-hoodie",
+        "https://rallyoffcourt.com/products/the-roc-on-record-bottle-white",
+        "https://rallyoffcourt.com/products/the-roc-on-record-bottle-black",
+        "https://rallyoffcourt.com/products/the-free-to-play-tee-loose-fit",
+        "https://rallyoffcourt.com/products/the-free-to-play-tee-slim-fit",
+        "https://rallyoffcourt.com/products/the-roc-dont-ask-tote"
+      ]
+    },
+    "Pickleball Gifts She'll Actually Want": {
+      "file": "pickleball-gifts-shell-actually-want.xml",
+      "matched": 8,
+      "published_items": 8,
+      "items": [
+        "https://rallyoffcourt.com/products/the-roc-side-piece-mouse-pad",
+        "https://rallyoffcourt.com/products/the-roc-debrief-mug-black",
+        "https://rallyoffcourt.com/products/the-roc-debrief-mug-white",
+        "https://rallyoffcourt.com/products/the-roc-keep-it-together-towel",
+        "https://rallyoffcourt.com/products/the-roc-on-record-bottle-white",
+        "https://rallyoffcourt.com/products/the-roc-on-record-bottle-black",
+        "https://rallyoffcourt.com/products/the-roc-still-has-standards-coaster",
+        "https://rallyoffcourt.com/products/the-roc-credential-sticker"
+      ]
+    },
+    "The Pickleball Bag Edit": {
+      "file": "the-pickleball-bag-edit.xml",
+      "matched": 4,
+      "published_items": 4,
+      "items": [
+        "https://rallyoffcourt.com/products/the-roc-keep-it-together-towel",
+        "https://rallyoffcourt.com/products/the-roc-on-record-bottle-white",
+        "https://rallyoffcourt.com/products/the-roc-on-record-bottle-black",
+        "https://rallyoffcourt.com/products/the-roc-dont-ask-tote"
+      ]
+    },
+    "Post-Pickleball Coffee": {
+      "file": "post-pickleball-coffee.xml",
+      "matched": 3,
+      "published_items": 3,
+      "items": [
+        "https://rallyoffcourt.com/products/the-roc-debrief-mug-black",
+        "https://rallyoffcourt.com/products/the-roc-debrief-mug-white",
+        "https://rallyoffcourt.com/products/the-roc-still-has-standards-coaster"
+      ]
+    },
+    "Pickleball Accessories & Finds": {
+      "file": "pickleball-accessories-finds.xml",
+      "matched": 8,
+      "published_items": 8,
+      "items": [
+        "https://rallyoffcourt.com/products/the-roc-side-piece-mouse-pad",
+        "https://rallyoffcourt.com/products/the-roc-keep-it-together-towel",
+        "https://rallyoffcourt.com/products/the-roc-incognito-hat-white",
+        "https://rallyoffcourt.com/products/the-roc-incognito-hat-black",
+        "https://rallyoffcourt.com/products/the-roc-on-record-bottle-white",
+        "https://rallyoffcourt.com/products/the-roc-on-record-bottle-black",
+        "https://rallyoffcourt.com/products/the-roc-dont-ask-tote",
+        "https://rallyoffcourt.com/products/the-roc-credential-sticker"
+      ]
+    },
+    "Weekend Pickleball Plans": {
+      "file": "weekend-pickleball-plans.xml",
+      "matched": 8,
+      "published_items": 8,
+      "items": [
+        "https://rallyoffcourt.com/products/the-free-to-play-hoodie",
+        "https://rallyoffcourt.com/products/the-roc-uniform-tee-white",
+        "https://rallyoffcourt.com/products/the-roc-uniform-tee-black",
+        "https://rallyoffcourt.com/products/the-roc-alibi-hoodie-white",
+        "https://rallyoffcourt.com/products/the-roc-alibi-hoodie-black",
+        "https://rallyoffcourt.com/products/the-free-to-play-tee-loose-fit",
+        "https://rallyoffcourt.com/products/the-free-to-play-tee-slim-fit",
+        "https://rallyoffcourt.com/products/the-roc-dont-ask-tote"
+      ]
+    }
+  },
+  "unclassified": []
+}
