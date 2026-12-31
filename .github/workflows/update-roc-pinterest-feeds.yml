@@ -1,0 +1,41 @@
+name: Update ROC Pinterest Feeds
+
+on:
+  schedule:
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "roc-pinterest-feeds/generate_feeds.py"
+      - "roc-pinterest-feeds/roc-pinterest-config.json"
+      - ".github/workflows/update-roc-pinterest-feeds.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: roc-pinterest-feeds
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate feeds
+        run: python roc-pinterest-feeds/generate_feeds.py
+      - name: Commit refreshed feeds
+        run: |
+          git config user.name "roc-feeds-bot"
+          git config user.email "actions@github.com"
+          git add roc-pinterest-feeds/feeds roc-pinterest-feeds/audit.json
+          if git diff --cached --quiet; then
+            echo "No feed changes."
+          else
+            git commit -m "Refresh Pinterest board feeds"
+            git push
+          fi
